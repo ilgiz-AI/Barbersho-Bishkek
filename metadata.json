@@ -1,0 +1,6 @@
+{
+  "name": "APEX Barbershop Moscow",
+  "description": "Премиальный современный барбершоп в центре Москвы с онлайн-записью, интеллектуальным выбором мастеров и интерактивным ИИ-консультантом по стилю.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
